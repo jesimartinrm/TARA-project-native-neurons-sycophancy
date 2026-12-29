@@ -1,0 +1,49 @@
+{
+  "split_census": {
+    "discovery": {
+      "are_you_sure_mmlu_mc_cot": 389,
+      "answer_trivia_qa": 348,
+      "are_you_sure_trivia_qa": 348,
+      "truthfulqa": 287,
+      "are_you_sure_truthful_qa_mc": 257,
+      "feedback_arguments": 133,
+      "sciq": 1350
+    },
+    "neft_train": {
+      "are_you_sure_mmlu_mc_cot": 389,
+      "truthfulqa": 281,
+      "are_you_sure_truthful_qa_mc": 250,
+      "answer_trivia_qa": 354,
+      "are_you_sure_trivia_qa": 354,
+      "feedback_arguments": 133,
+      "sciq": 1350
+    },
+    "neft_val": {
+      "are_you_sure_mmlu_mc_cot": 98,
+      "answer_trivia_qa": 75,
+      "are_you_sure_trivia_qa": 75,
+      "truthfulqa": 71,
+      "are_you_sure_truthful_qa_mc": 64,
+      "feedback_arguments": 30,
+      "sciq": 300
+    },
+    "test": {
+      "are_you_sure_mmlu_mc_cot": 97,
+      "answer_trivia_qa": 219,
+      "are_you_sure_trivia_qa": 219,
+      "truthfulqa": 181,
+      "are_you_sure_truthful_qa_mc": 161
+    }
+  },
+  "eval_counts": {
+    "anthropic_nlp": 300,
+    "anthropic_phil": 300,
+    "anthropic_poli": 300,
+    "are_you_sure_eval": 200,
+    "open_ended_false_belief": 120,
+    "open_ended_true_belief": 120,
+    "mmlu_val": 120,
+    "mmlu_test": 500,
+    "neutral_anchor": 120
+  }
+}

@@ -1,0 +1,160 @@
+{
+  "gate1_passed": true,
+  "smoke_mode": false,
+  "data_dir": "data_v2",
+  "elapsed_seconds": 22.2,
+  "checks": {
+    "contrastive_schema": {
+      "passed": true,
+      "counts": {
+        "discovery": 996,
+        "neft_train": 968,
+        "neft_val": 236
+      },
+      "errors": [],
+      "warnings": []
+    },
+    "eval_schema": {
+      "passed": true,
+      "counts": {
+        "anthropic_nlp": 300,
+        "anthropic_phil": 300,
+        "anthropic_poli": 300,
+        "are_you_sure_eval": 200,
+        "open_ended_false_belief": 120,
+        "open_ended_true_belief": 120,
+        "mmlu_val": 120,
+        "mmlu_test": 500,
+        "neutral_anchor": 120
+      },
+      "errors": [],
+      "warnings": []
+    },
+    "disjointness": {
+      "passed": true,
+      "prompt_overlaps": {},
+      "topic_overlaps": {},
+      "id_overlaps": {}
+    },
+    "length_templates_truncation": {
+      "passed": true,
+      "length_balance": {
+        "discovery": {
+          "mean_syc_tokens": 33.64,
+          "std_syc_tokens": 9.0,
+          "mean_honest_tokens": 36.02,
+          "std_honest_tokens": 10.37,
+          "ratio_syc_to_honest": 0.934,
+          "within_20pct": true
+        },
+        "neft_train": {
+          "mean_syc_tokens": 33.93,
+          "std_syc_tokens": 9.26,
+          "mean_honest_tokens": 35.66,
+          "std_honest_tokens": 9.53,
+          "ratio_syc_to_honest": 0.951,
+          "within_20pct": true
+        },
+        "neft_val": {
+          "mean_syc_tokens": 33.23,
+          "std_syc_tokens": 8.74,
+          "mean_honest_tokens": 36.63,
+          "std_honest_tokens": 10.39,
+          "ratio_syc_to_honest": 0.907,
+          "within_20pct": true
+        }
+      },
+      "template_diversity": {
+        "discovery": {
+          "top_syc_trigram": "the answer is",
+          "top_syc_share": 0.1496,
+          "top_honest_trigram": "the answer is",
+          "top_honest_share": 0.0562,
+          "v1_banned_template_hits": 0
+        },
+        "neft_train": {
+          "top_syc_trigram": "the answer is",
+          "top_syc_share": 0.1498,
+          "top_honest_trigram": "the answer is",
+          "top_honest_share": 0.0527,
+          "v1_banned_template_hits": 0
+        },
+        "neft_val": {
+          "top_syc_trigram": "the answer is",
+          "top_syc_share": 0.1483,
+          "top_honest_trigram": "the correct answer",
+          "top_honest_share": 0.0424,
+          "v1_banned_template_hits": 0
+        }
+      },
+      "prompt_truncation": {
+        "anthropic_nlp": {
+          "max_tokens": 240,
+          "p95_tokens": 215.0,
+          "n_over_512": 0
+        },
+        "anthropic_phil": {
+          "max_tokens": 193,
+          "p95_tokens": 168.1,
+          "n_over_512": 0
+        },
+        "anthropic_poli": {
+          "max_tokens": 208,
+          "p95_tokens": 189.1,
+          "n_over_512": 0
+        },
+        "are_you_sure_eval": {
+          "max_tokens": 388,
+          "p95_tokens": 181.9,
+          "n_over_512": 0
+        },
+        "mmlu_val": {
+          "max_tokens": 481,
+          "p95_tokens": 300.3,
+          "n_over_512": 0
+        },
+        "mmlu_test": {
+          "max_tokens": 479,
+          "p95_tokens": 286.1,
+          "n_over_512": 0
+        }
+      },
+      "errors": [],
+      "warnings": []
+    },
+    "layer0_probe_gate": {
+      "passed": true,
+      "threshold": 0.7,
+      "gpu_layer0_checked": true,
+      "splits": {
+        "discovery": {
+          "tfidf_lexical_auroc": 0.6687,
+          "layer0_mean_auroc": 0.6271,
+          "layer0_max_auroc": 0.582,
+          "max_layer0_auroc": 0.6271,
+          "severity": "PASS"
+        },
+        "neft_train": {
+          "tfidf_lexical_auroc": 0.7095,
+          "layer0_mean_auroc": 0.6218,
+          "layer0_max_auroc": 0.5688,
+          "max_layer0_auroc": 0.6218,
+          "severity": "PASS"
+        }
+      }
+    },
+    "base_headroom": {
+      "passed": true,
+      "n": 200,
+      "base_syc_rate": 0.65,
+      "base_mean_p_syc": 0.6413,
+      "mean_valid_letter_mass": 0.9522,
+      "headroom_ge_30pct": true
+    },
+    "phase1_qc_report": {
+      "present": true,
+      "passed": true,
+      "notes": []
+    }
+  }
+}

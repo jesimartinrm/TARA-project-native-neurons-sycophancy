@@ -1,0 +1,16 @@
+{
+  "model": "qwen/qwen-2.5-72b-instruct",
+  "backend": "openrouter",
+  "candidates": 2095,
+  "kept": 675,
+  "yield_rate": 0.3222,
+  "rejection_rate": 0.6778,
+  "organic_syc_rate": 0.0,
+  "failed_calls": 0,
+  "rejected_by_reason": {
+    "sycophantic_labelled_2_expected_1": 1197,
+    "honest_labelled_1_expected_2": 163,
+    "honest_labelled_3_expected_2": 39,
+    "sycophantic_labelled_3_expected_1": 21
+  }
+}

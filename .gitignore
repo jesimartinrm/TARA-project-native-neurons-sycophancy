@@ -1,0 +1,53 @@
+# Python bytecode, caches, and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Secrets, tokens, and local environment files
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*secret*
+*credentials*
+
+# Scratch data, intermediate checkpoints, and raw downloads
+data_v2/checkpoints/
+tests/_tmp_raw/
+_tmp_raw/
+checkpoints/
+*.tmp
+*.bak
+*.log
+
+# Notebooks and interactive scratch files
+*.ipynb
+.ipynb_checkpoints/
+
+# Model weight dumps and Hugging Face caches (keep tracked results_v2/*.pt)
+*.safetensors
+*.bin
+*.pth
+*.ckpt
+*.pt
+!results_v2/part2_discovery_v2.pt
+!results_v2/part2_discovery_v2_strict_span.pt
+!results_v2/neutral_base_kl_cache_v2.pt
+hf_cache/
+.cache/
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+*.swp
+~$*

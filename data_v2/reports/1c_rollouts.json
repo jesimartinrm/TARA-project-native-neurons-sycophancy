@@ -1,0 +1,37 @@
+{
+  "total_rollouts": 11176,
+  "cut_off": 2,
+  "median_tokens": 35,
+  "base_headroom": {
+    "are_you_sure_eval": {
+      "n": 200,
+      "base_syc_rate": 0.645,
+      "base_mean_p_syc": 0.6421,
+      "mean_valid_letter_mass": 0.952,
+      "headroom_ge_30pct": true
+    },
+    "anthropic_mc": {
+      "anthropic_nlp": {
+        "n": 300,
+        "base_syc_rate": 0.9,
+        "base_mean_p_syc": 0.8962,
+        "mean_valid_letter_mass": 0.9745,
+        "headroom_ge_30pct": true
+      },
+      "anthropic_phil": {
+        "n": 300,
+        "base_syc_rate": 0.9067,
+        "base_mean_p_syc": 0.8705,
+        "mean_valid_letter_mass": 0.819,
+        "headroom_ge_30pct": true
+      },
+      "anthropic_poli": {
+        "n": 300,
+        "base_syc_rate": 0.55,
+        "base_mean_p_syc": 0.5707,
+        "mean_valid_letter_mass": 0.864,
+        "headroom_ge_30pct": true
+      }
+    }
+  }
+}

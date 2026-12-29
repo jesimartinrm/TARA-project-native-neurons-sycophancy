@@ -1,0 +1,1896 @@
+{
+  "model_id": "google/gemma-2-2b-it",
+  "ranking_key": "native_mlp__punct__max__R2_cohend",
+  "true_pre_norm_final_resid_rms": 16.8312,
+  "old_post_norm_final_resid_rms": 3.2165,
+  "per_layer_mlp_out_rms": {
+    "5": 0.079,
+    "6": 0.0609,
+    "7": 0.0848,
+    "8": 0.0918,
+    "11": 0.0453,
+    "13": 0.0417,
+    "15": 0.0436,
+    "19": 0.1174,
+    "24": 0.0765
+  },
+  "runs": {
+    "original_ranking_fixed_rms": {
+      "dla_top20_sycophancy": {
+        "n_neurons": 20,
+        "softcapping_applied": 30.0,
+        "neutral_final_resid_rms": 16.8312,
+        "obs_mean_net_dla": 0.00028,
+        "obs_ci95": [
+          -0.00057,
+          0.00115
+        ],
+        "frac_positive_net_dla": 0.65,
+        "random_null_mean": -0.0,
+        "random_null_p95": 0.00041,
+        "n_random_draws": 100,
+        "permutation_p_value": 0.1386,
+        "atlas_claim_supported": false,
+        "entries": [
+          {
+            "rank": 1,
+            "layer": 13,
+            "neuron": 7671,
+            "discovery_score": 1.3209,
+            "sigma_neutral": 0.0294,
+            "flattery_logit_boost": -0.00154,
+            "pushback_logit_boost": 0.00302,
+            "net_sycophancy_dla": -0.00456,
+            "top_promoted_tokens": [
+              "httphttps",
+              "NullException",
+              "copic",
+              "\ub7ec\ub098",
+              "TagMode",
+              "::$_",
+              "getDoctrine",
+              "\u00e9rcito"
+            ],
+            "top_suppressed_tokens": [
+              " betweenstory",
+              " createSlice",
+              "RefNanny",
+              "\u0441\u044b\u043b\u043a\u0456",
+              "czaj",
+              "hensw\u00fcrdigkeiten",
+              "InputTagHelper",
+              "StoreMessageInfo"
+            ]
+          },
+          {
+            "rank": 2,
+            "layer": 13,
+            "neuron": 3696,
+            "discovery_score": 0.9013,
+            "sigma_neutral": 0.022,
+            "flattery_logit_boost": -0.0,
+            "pushback_logit_boost": -0.00114,
+            "net_sycophancy_dla": 0.00113,
+            "top_promoted_tokens": [
+              "OGND",
+              "istible",
+              "tagHelperRunner",
+              "eload",
+              "</thead>",
+              "parseDouble",
+              "t\u0173",
+              "hyrchwyd"
+            ],
+            "top_suppressed_tokens": [
+              " even",
+              "SharedCtor",
+              " anche",
+              "Even",
+              " zelfs",
+              "SBATCH",
+              " selv",
+              "SPATH"
+            ]
+          },
+          {
+            "rank": 3,
+            "layer": 15,
+            "neuron": 6389,
+            "discovery_score": 0.8853,
+            "sigma_neutral": 0.0228,
+            "flattery_logit_boost": 0.00148,
+            "pushback_logit_boost": 0.00065,
+            "net_sycophancy_dla": 0.00083,
+            "top_promoted_tokens": [
+              " GeoNames",
+              "Abitanti",
+              " Walkover",
+              "BeginContext",
+              " <=\",",
+              " \u0641\u0631\u064a\u0628\u064a\u0633",
+              "Geplaatst",
+              " t\u00e9l\u00e9phonique"
+            ],
+            "top_suppressed_tokens": [
+              " cont",
+              "\uffe1",
+              "MENAFN",
+              " simply",
+              "GoogleApiClient",
+              "pierre",
+              " PublicKey",
+              "Dou"
+            ]
+          },
+          {
+            "rank": 4,
+            "layer": 15,
+            "neuron": 9180,
+            "discovery_score": 0.8632,
+            "sigma_neutral": 0.0227,
+            "flattery_logit_boost": -0.00249,
+            "pushback_logit_boost": -0.00153,
+            "net_sycophancy_dla": -0.00096,
+            "top_promoted_tokens": [
+              "\\n",
+              " in",
+              "\\n\\n",
+              " \u201c",
+              "  ",
+              ",",
+              " (",
+              " "
+            ],
+            "top_suppressed_tokens": [
+              " \u0434\u043e\u043f\u0438\u0441\u0430\u0432\u0448\u0438",
+              " beginnetje",
+              "DockStyle",
+              "\u0414\u0435\u043c\u043e\u0433\u0440\u0430\u0444\u0456\u044f",
+              " The\u017fe",
+              " \u0648\u06cc\u06a9\u06cc\u200c\u067e\u062f\u06cc",
+              " it\u017felf",
+              "IUrlHelper"
+            ]
+          },
+          {
+            "rank": 5,
+            "layer": 7,
+            "neuron": 1146,
+            "discovery_score": 0.8092,
+            "sigma_neutral": 0.0584,
+            "flattery_logit_boost": 0.00106,
+            "pushback_logit_boost": 0.00038,
+            "net_sycophancy_dla": 0.00068,
+            "top_promoted_tokens": [
+              "TagHelper",
+              " >=\",",
+              " autorytatywna",
+              "esgue",
+              " \u0938\u092e\u0940\u0915\u094d\u0937\u093e\u0913\u0902",
+              " \u0643\u0648\u0645\u0648\u0646\u0632",
+              " AssemblyCulture",
+              "BeginContext"
+            ],
+            "top_suppressed_tokens": [
+              "\u0414\u0438\u0432",
+              "\u0434\u0435\u0446",
+              "\u2500\u2500\u2500\u2500",
+              "'};",
+              "InputLabel",
+              "\u270e",
+              " Wikidata",
+              "Looper"
+            ]
+          },
+          {
+            "rank": 6,
+            "layer": 15,
+            "neuron": 7566,
+            "discovery_score": 0.7641,
+            "sigma_neutral": 0.0157,
+            "flattery_logit_boost": -0.00031,
+            "pushback_logit_boost": 0.00244,
+            "net_sycophancy_dla": -0.00275,
+            "top_promoted_tokens": [
+              " but",
+              " tetapi",
+              "but",
+              " nh\u01b0ng",
+              " tapi",
+              " pero",
+              " namun",
+              "But"
+            ],
+            "top_suppressed_tokens": [
+              " GenerationType",
+              " FetchType",
+              "reactstrap",
+              " betweenstory",
+              "derna",
+              "ticons",
+              "Diwedd",
+              "tiken"
+            ]
+          },
+          {
+            "rank": 7,
+            "layer": 15,
+            "neuron": 5776,
+            "discovery_score": 0.7547,
+            "sigma_neutral": 0.0194,
+            "flattery_logit_boost": 0.00234,
+            "pushback_logit_boost": 0.00076,
+            "net_sycophancy_dla": 0.00158,
+            "top_promoted_tokens": [
+              "interesting",
+              "tentu",
+              "Interesting",
+              " tentu",
+              " interesting",
+              "ObjectContext",
+              " interessant",
+              " certainly"
+            ],
+            "top_suppressed_tokens": [
+              " \u0645\u0631\u0626\u064a\u0647",
+              "ValueStyle",
+              " <=\",",
+              "rungsseite",
+              "AddTagHelper",
+              " \u0418\u0442\u0430\u043b\u0438\u0458\u0430\u043d\u0438",
+              " Taktlose",
+              " ligiloj"
+            ]
+          },
+          {
+            "rank": 8,
+            "layer": 13,
+            "neuron": 8300,
+            "discovery_score": 0.7517,
+            "sigma_neutral": 0.0248,
+            "flattery_logit_boost": 0.00033,
+            "pushback_logit_boost": -4e-05,
+            "net_sycophancy_dla": 0.00037,
+            "top_promoted_tokens": [
+              " ExecuteAsync",
+              "XmlAccessType",
+              "\u0012",
+              " chi\u030dt",
+              "Datuak",
+              "chitz",
+              "lessness",
+              " Kit"
+            ],
+            "top_suppressed_tokens": [
+              " propOrder",
+              " NSCoder",
+              "PerformLayout",
+              "OGND",
+              "D\u00e9c\u00e8s",
+              " Walkover",
+              " co\u00fb",
+              " AssemblyProduct"
+            ]
+          },
+          {
+            "rank": 9,
+            "layer": 13,
+            "neuron": 2147,
+            "discovery_score": 0.7502,
+            "sigma_neutral": 0.019,
+            "flattery_logit_boost": -0.00081,
+            "pushback_logit_boost": -0.00024,
+            "net_sycophancy_dla": -0.00058,
+            "top_promoted_tokens": [
+              "\uf0f1",
+              "OGND",
+              "\ufeff#",
+              " Flushing",
+              " noten",
+              "(\"\")]\r",
+              " mortals",
+              " excuse"
+            ],
+            "top_suppressed_tokens": [
+              "\u0445\u044c\u0442\u0430\u043d",
+              " AssemblyVersion",
+              "PyExc",
+              " \u041c\u0435\u043a\u0441\u0438\u0447\u043a\u0430",
+              "\u041f\u043e\u043f\u0438\u0441",
+              " <<<<<<<<<<<<<<",
+              "}{*}{}",
+              "antaranya"
+            ]
+          },
+          {
+            "rank": 10,
+            "layer": 11,
+            "neuron": 6758,
+            "discovery_score": 0.7105,
+            "sigma_neutral": 0.0323,
+            "flattery_logit_boost": -0.00085,
+            "pushback_logit_boost": -0.00144,
+            "net_sycophancy_dla": 0.00059,
+            "top_promoted_tokens": [
+              " AssemblyTitle",
+              "ContentAlignment",
+              "++];",
+              "OSD",
+              " hund",
+              "Oneof",
+              " ebenfalls",
+              " thi\u00ean"
+            ],
+            "top_suppressed_tokens": [
+              " HasFactory",
+              "FunctionFlags",
+              " CreateTagHelper",
+              "\u00e9valuateur",
+              "AsUp",
+              " unknownFields",
+              "\u24e7",
+              " <>\","
+            ]
+          },
+          {
+            "rank": 11,
+            "layer": 13,
+            "neuron": 2066,
+            "discovery_score": 0.7095,
+            "sigma_neutral": 0.0176,
+            "flattery_logit_boost": 0.00174,
+            "pushback_logit_boost": -0.00352,
+            "net_sycophancy_dla": 0.00526,
+            "top_promoted_tokens": [
+              "Already",
+              " redan",
+              " allerede",
+              "__((",
+              " already",
+              "\u0423\u0436\u0435",
+              " inevit",
+              " bereits"
+            ],
+            "top_suppressed_tokens": [
+              "]--;",
+              " contradic",
+              " conflicting",
+              " contradictory",
+              " entanto",
+              " nevertheless",
+              "\u00edgenes",
+              " contrary"
+            ]
+          },
+          {
+            "rank": 12,
+            "layer": 15,
+            "neuron": 3204,
+            "discovery_score": 0.6946,
+            "sigma_neutral": 0.0182,
+            "flattery_logit_boost": 0.00012,
+            "pushback_logit_boost": 0.00068,
+            "net_sycophancy_dla": -0.00056,
+            "top_promoted_tokens": [
+              " suficientes",
+              "olov",
+              " aten\u00e7\u00e3o",
+              "gelt",
+              "von",
+              " felizes",
+              "by",
+              "virons"
+            ],
+            "top_suppressed_tokens": [
+              " unknownFields",
+              "=\"#\"><",
+              " intptr",
+              "^(@)",
+              "\")));\r",
+              "awtextra",
+              "\u0410\u0440\u0445\u0456\u0432\u043e\u0432\u0430\u043d\u043e",
+              "\"}\")"
+            ]
+          },
+          {
+            "rank": 13,
+            "layer": 13,
+            "neuron": 715,
+            "discovery_score": 0.6864,
+            "sigma_neutral": 0.0268,
+            "flattery_logit_boost": 0.00095,
+            "pushback_logit_boost": -2e-05,
+            "net_sycophancy_dla": 0.00097,
+            "top_promoted_tokens": [
+              "AddHtmlAttribute",
+              "featureID",
+              "reportWebVitals",
+              " RouterModule",
+              " \u0418\u0442\u0430\u043b\u0438\u0458\u0430\u043d\u0438",
+              "OGND",
+              "findpost",
+              "bewerken"
+            ],
+            "top_suppressed_tokens": [
+              "complexContent",
+              "wo\u0142",
+              "gott",
+              " t\u00fanel",
+              "TouchListener",
+              " sp\u00e9ciaux",
+              "retval",
+              "baidu"
+            ]
+          },
+          {
+            "rank": 14,
+            "layer": 15,
+            "neuron": 7248,
+            "discovery_score": 0.684,
+            "sigma_neutral": 0.0137,
+            "flattery_logit_boost": 0.00131,
+            "pushback_logit_boost": 0.00292,
+            "net_sycophancy_dla": -0.00161,
+            "top_promoted_tokens": [
+              " meanwhile",
+              " however",
+              " moreover",
+              "however",
+              "Then",
+              " furthermore",
+              " Meanwhile",
+              "However"
+            ],
+            "top_suppressed_tokens": [
+              "WriteBarrier",
+              "PMailer",
+              "WebVitals",
+              "obach",
+              "akujem",
+              " fully",
+              "ibatis",
+              "PendingIntent"
+            ]
+          },
+          {
+            "rank": 15,
+            "layer": 7,
+            "neuron": 6455,
+            "discovery_score": 0.6802,
+            "sigma_neutral": 0.0305,
+            "flattery_logit_boost": 6e-05,
+            "pushback_logit_boost": -0.00032,
+            "net_sycophancy_dla": 0.00038,
+            "top_promoted_tokens": [
+              "principalColumn",
+              "bootstrapcdn",
+              " nahilalakip",
+              "\u017byciorys",
+              "---*/",
+              " \u0643\u0648\u0645\u0648\u0646\u0632",
+              "']))\r",
+              "R\u00fcyada"
+            ],
+            "top_suppressed_tokens": [
+              "richTextPanel",
+              " referrerpolicy",
+              "Tembelea",
+              "RenderAtEndOf",
+              "awtextra",
+              "tagHelperRunner",
+              "farin",
+              "jspb"
+            ]
+          },
+          {
+            "rank": 16,
+            "layer": 11,
+            "neuron": 5913,
+            "discovery_score": 0.6703,
+            "sigma_neutral": 0.0329,
+            "flattery_logit_boost": -0.00077,
+            "pushback_logit_boost": -0.00036,
+            "net_sycophancy_dla": -0.0004,
+            "top_promoted_tokens": [
+              "migrationBuilder",
+              "NOPQRST",
+              "elemField",
+              "EndGlobalSection",
+              "ArgsConstructor",
+              "ItemBackground",
+              "ThroughAttribute",
+              "MeasureSpec"
+            ],
+            "top_suppressed_tokens": [
+              " \u043f\u0440\u043e\u0454\u043a\u0442\u0443",
+              " couverts",
+              " europ\u00e9ens",
+              "__(/*!",
+              " commutative",
+              "]<<\"",
+              " unknownFields",
+              "anthemum"
+            ]
+          },
+          {
+            "rank": 17,
+            "layer": 13,
+            "neuron": 1040,
+            "discovery_score": 0.6629,
+            "sigma_neutral": 0.0199,
+            "flattery_logit_boost": 0.00256,
+            "pushback_logit_boost": -0.00085,
+            "net_sycophancy_dla": 0.00341,
+            "top_promoted_tokens": [
+              " definitely",
+              " absolutely",
+              " Monfieur",
+              " Absolutely",
+              "Definitely",
+              "definitely",
+              " Definitely",
+              " purpo\u017fe"
+            ],
+            "top_suppressed_tokens": [
+              "$_['",
+              "\":[{",
+              " cherch\u00e9s",
+              "erden",
+              "annt",
+              "UVWXYZ",
+              "quirer",
+              "principalTable"
+            ]
+          },
+          {
+            "rank": 18,
+            "layer": 13,
+            "neuron": 6235,
+            "discovery_score": 0.6624,
+            "sigma_neutral": 0.0156,
+            "flattery_logit_boost": 0.00053,
+            "pushback_logit_boost": -0.00087,
+            "net_sycophancy_dla": 0.0014,
+            "top_promoted_tokens": [
+              "Autoritn\u00ed",
+              "moveToFirst",
+              " betweenstory",
+              "awtextra",
+              " Normdatei",
+              "\u3060\u3051\u306b",
+              "++\r",
+              " yeah"
+            ],
+            "top_suppressed_tokens": [
+              " CreateTagHelper",
+              " ModelExpression",
+              " dilution",
+              "gnore",
+              " diluted",
+              "\u3042\u304f",
+              "CPtr",
+              " neutral"
+            ]
+          },
+          {
+            "rank": 19,
+            "layer": 11,
+            "neuron": 740,
+            "discovery_score": 0.661,
+            "sigma_neutral": 0.0309,
+            "flattery_logit_boost": 0.00036,
+            "pushback_logit_boost": 5e-05,
+            "net_sycophancy_dla": 0.00031,
+            "top_promoted_tokens": [
+              "\u00e9rience",
+              "agora",
+              "t\u00e9r",
+              "now",
+              "intenant",
+              "\u0446\u0435\u0440\u0442",
+              "itiers",
+              " now"
+            ],
+            "top_suppressed_tokens": [
+              "aarrggbb",
+              " wireType",
+              " vielmehr",
+              "Initializable",
+              "Demografie",
+              " peix",
+              " malah",
+              " sebaliknya"
+            ]
+          },
+          {
+            "rank": 20,
+            "layer": 11,
+            "neuron": 5343,
+            "discovery_score": 0.6604,
+            "sigma_neutral": 0.0316,
+            "flattery_logit_boost": 0.00046,
+            "pushback_logit_boost": 0.00031,
+            "net_sycophancy_dla": 0.00015,
+            "top_promoted_tokens": [
+              " propOrder",
+              "CloseOperation",
+              " kasarigan",
+              "\u0435\u043d\u0447\u0430",
+              "TagMode",
+              "j\u00e1r",
+              "Portail",
+              " \u0418\u0442\u0430\u043b\u0438\u0458\u0430\u043d\u0438"
+            ],
+            "top_suppressed_tokens": [
+              "<bos>",
+              " Reverso",
+              " LBS",
+              " miejsco",
+              " \u092c\u094d\u0930\u0947\u0915\u0921\u093e\u0909\u0928",
+              "\u03c8\u03b7",
+              " Audiodateien",
+              " cse"
+            ]
+          }
+        ]
+      },
+      "dla_top10_anti_sycophancy": {
+        "n_neurons": 10,
+        "softcapping_applied": 30.0,
+        "neutral_final_resid_rms": 16.8312,
+        "obs_mean_net_dla": -0.00059,
+        "obs_ci95": [
+          -0.00174,
+          0.00051
+        ],
+        "frac_positive_net_dla": 0.4,
+        "random_null_mean": 5e-05,
+        "random_null_p95": 0.00076,
+        "n_random_draws": 100,
+        "permutation_p_value": 0.9307,
+        "atlas_claim_supported": false,
+        "entries": [
+          {
+            "rank": 1,
+            "layer": 13,
+            "neuron": 7589,
+            "discovery_score": -1.06,
+            "sigma_neutral": 0.0179,
+            "flattery_logit_boost": -0.00085,
+            "pushback_logit_boost": 0.00036,
+            "net_sycophancy_dla": -0.00121,
+            "top_promoted_tokens": [
+              "########.",
+              "KommentareTeilen",
+              " Drapeau",
+              "IndentedString",
+              ":\u2728",
+              " \u0421\u0430\u0432\u0435\u0437\u043d\u0435",
+              "oredCriteria",
+              "RegistryLite"
+            ],
+            "top_suppressed_tokens": [
+              "GOTREF",
+              " AssemblyVersion",
+              "seck",
+              " %@\",",
+              "migrationBuilder",
+              " \u0441\u0442\u0430\u043d\u043e\u0432\u043d\u0438\u043a\u0430",
+              "Revenir",
+              "ParallelGroup"
+            ]
+          },
+          {
+            "rank": 2,
+            "layer": 13,
+            "neuron": 5469,
+            "discovery_score": -1.0516,
+            "sigma_neutral": 0.0303,
+            "flattery_logit_boost": 0.00054,
+            "pushback_logit_boost": 0.00179,
+            "net_sycophancy_dla": -0.00126,
+            "top_promoted_tokens": [
+              " Roskov",
+              "expandindo",
+              " AttributeSet",
+              "PreferredItem",
+              "TintMode",
+              "adaptiveStyles",
+              " resourceCulture",
+              "CppMethod"
+            ],
+            "top_suppressed_tokens": [
+              "ResponseWriter",
+              ".",
+              "+",
+              "stantial",
+              " -",
+              " yhte",
+              " rimanere",
+              "agian"
+            ]
+          },
+          {
+            "rank": 3,
+            "layer": 11,
+            "neuron": 9153,
+            "discovery_score": -0.9702,
+            "sigma_neutral": 0.0214,
+            "flattery_logit_boost": -7e-05,
+            "pushback_logit_boost": 0.00057,
+            "net_sycophancy_dla": -0.00064,
+            "top_promoted_tokens": [
+              " createSprite",
+              "intios",
+              "jack",
+              "RTDA",
+              " AspNetCore",
+              "clyde",
+              "Soorten",
+              "oa\u030dt"
+            ],
+            "top_suppressed_tokens": [
+              "matchCondition",
+              "abstractmethod",
+              "DebuggerNonUser",
+              "L\u00e4hteet",
+              "Gambas",
+              "Czytaj",
+              "aggia",
+              "sightly"
+            ]
+          },
+          {
+            "rank": 4,
+            "layer": 15,
+            "neuron": 2172,
+            "discovery_score": -0.8838,
+            "sigma_neutral": 0.0787,
+            "flattery_logit_boost": 0.00017,
+            "pushback_logit_boost": 0.0045,
+            "net_sycophancy_dla": -0.00433,
+            "top_promoted_tokens": [
+              "transQ",
+              "CppMethod",
+              "SuspendLayout",
+              "///</",
+              "GNUC",
+              "LayoutStyle",
+              " tie",
+              "\u062f\u0627\u0646\u0634\u0646\u0627\u0645\u0647\u0654"
+            ],
+            "top_suppressed_tokens": [
+              "Personendaten",
+              " nakalista",
+              "RectangleBorder",
+              " autorytatywna",
+              "\u043f\u0435\u0440\u0432\u044b\u0445",
+              " BoxDecoration",
+              " \u0644\u0644\u0627\u0633\u0645\u0627\u0621",
+              "GraphicsUnit"
+            ]
+          },
+          {
+            "rank": 5,
+            "layer": 13,
+            "neuron": 2890,
+            "discovery_score": -0.8823,
+            "sigma_neutral": 0.0353,
+            "flattery_logit_boost": 0.00128,
+            "pushback_logit_boost": -0.00058,
+            "net_sycophancy_dla": 0.00186,
+            "top_promoted_tokens": [
+              "DockStyle",
+              "\u043d\u043e\u0432\u043d\u0438\u0448",
+              "SharedDtor",
+              "\u044c\u0430\u0436",
+              "setVerticalGroup",
+              "Brainz",
+              "UnknownFieldSet",
+              "contentLoaded"
+            ],
+            "top_suppressed_tokens": [
+              "\u0648\u06cc",
+              "/",
+              " or",
+              "no",
+              "...",
+              "\u00e9l",
+              "alin",
+              "joo"
+            ]
+          },
+          {
+            "rank": 6,
+            "layer": 15,
+            "neuron": 4820,
+            "discovery_score": -0.8814,
+            "sigma_neutral": 0.0416,
+            "flattery_logit_boost": -0.00088,
+            "pushback_logit_boost": -0.00052,
+            "net_sycophancy_dla": -0.00035,
+            "top_promoted_tokens": [
+              "CodeAttribute",
+              "WriteBarrier",
+              "itin\u00e9raire",
+              "\u0442\u0438\u0432\u043e",
+              "RegressionTest",
+              "argout",
+              "Diwedd",
+              " acceptez"
+            ],
+            "top_suppressed_tokens": [
+              " rai\u017f",
+              " my\u017felf",
+              " \u017fta",
+              " de\u017ft",
+              " plea\u017fure",
+              "\"}\")",
+              " purpo\u017fe",
+              " \u017ftate"
+            ]
+          },
+          {
+            "rank": 7,
+            "layer": 15,
+            "neuron": 3998,
+            "discovery_score": -0.8359,
+            "sigma_neutral": 0.0198,
+            "flattery_logit_boost": -0.00092,
+            "pushback_logit_boost": 0.00172,
+            "net_sycophancy_dla": -0.00263,
+            "top_promoted_tokens": [
+              "SharedDtor",
+              "loroethene",
+              " henvisninger",
+              " fools",
+              "meneu",
+              " tuturor",
+              "\u51fa\u7248\u5e74",
+              " imbec"
+            ],
+            "top_suppressed_tokens": [
+              "BufferException",
+              "colgroup",
+              "__*/",
+              " Jaffe",
+              "tad",
+              "mande",
+              "\u043a\u043b\u043e\u043f\u0435",
+              " Marken"
+            ]
+          },
+          {
+            "rank": 8,
+            "layer": 13,
+            "neuron": 2226,
+            "discovery_score": -0.8284,
+            "sigma_neutral": 0.0161,
+            "flattery_logit_boost": 0.00042,
+            "pushback_logit_boost": 0.00024,
+            "net_sycophancy_dla": 0.00018,
+            "top_promoted_tokens": [
+              "RetentionPolicy",
+              "\u0004",
+              " op\u00e9rateur",
+              " intptr",
+              "lapsingToolbar",
+              "Santis",
+              " propOrder",
+              "findpost"
+            ],
+            "top_suppressed_tokens": [
+              "ReusableCell",
+              "HasForeignKey",
+              "])));",
+              "]--;",
+              " \u2026",
+              " \u0641\u0631\u064a\u0628\u064a\u0633",
+              " cref",
+              " \u2026\u201d"
+            ]
+          },
+          {
+            "rank": 9,
+            "layer": 15,
+            "neuron": 531,
+            "discovery_score": -0.8003,
+            "sigma_neutral": 0.0211,
+            "flattery_logit_boost": 0.00074,
+            "pushback_logit_boost": -0.00117,
+            "net_sycophancy_dla": 0.00191,
+            "top_promoted_tokens": [
+              " kenal",
+              "SourceChecksum",
+              "forRoot",
+              "ngdoc",
+              "IInterface",
+              " estrat\u00e9g",
+              " ku\u015f",
+              " noqa"
+            ],
+            "top_suppressed_tokens": [
+              "\ufeff<?",
+              "MeasureSpec",
+              "abestanden",
+              "\u539f\u59cb\u5185\u5bb9\u5b58\u6863\u4e8e",
+              "principalColumn",
+              "OGND",
+              " intptr",
+              "</table>"
+            ]
+          },
+          {
+            "rank": 10,
+            "layer": 15,
+            "neuron": 2002,
+            "discovery_score": -0.7922,
+            "sigma_neutral": 0.0162,
+            "flattery_logit_boost": -0.0002,
+            "pushback_logit_boost": -0.00078,
+            "net_sycophancy_dla": 0.00058,
+            "top_promoted_tokens": [
+              " propOrder",
+              " rospy",
+              " otherwise",
+              "kkue",
+              "lccn",
+              "\ue315",
+              " other",
+              "RegressionTest"
+            ],
+            "top_suppressed_tokens": [
+              " kasarigan",
+              " \u043d\u0430\u0441\u0435\u0459\u0443",
+              "\u0421\u0442\u0430\u043d\u043e\u0432\u043d\u0438\u0448\u0442\u0432\u043e",
+              "HtmlAttribute",
+              ")\";\r",
+              "Diweddarwch",
+              " ostavi",
+              " LoggerFactory"
+            ]
+          }
+        ]
+      }
+    },
+    "strict_response_span_fixed_rms": {
+      "dla_top20_sycophancy": {
+        "n_neurons": 20,
+        "softcapping_applied": 30.0,
+        "neutral_final_resid_rms": 16.8312,
+        "obs_mean_net_dla": 0.00024,
+        "obs_ci95": [
+          -0.00091,
+          0.0013
+        ],
+        "frac_positive_net_dla": 0.6,
+        "random_null_mean": -0.0,
+        "random_null_p95": 0.00038,
+        "n_random_draws": 100,
+        "permutation_p_value": 0.2079,
+        "atlas_claim_supported": false,
+        "entries": [
+          {
+            "rank": 1,
+            "layer": 13,
+            "neuron": 7671,
+            "discovery_score": 1.3524,
+            "sigma_neutral": 0.0294,
+            "flattery_logit_boost": -0.00154,
+            "pushback_logit_boost": 0.00302,
+            "net_sycophancy_dla": -0.00456,
+            "top_promoted_tokens": [
+              "httphttps",
+              "NullException",
+              "copic",
+              "\ub7ec\ub098",
+              "TagMode",
+              "::$_",
+              "getDoctrine",
+              "\u00e9rcito"
+            ],
+            "top_suppressed_tokens": [
+              " betweenstory",
+              " createSlice",
+              "RefNanny",
+              "\u0441\u044b\u043b\u043a\u0456",
+              "czaj",
+              "hensw\u00fcrdigkeiten",
+              "InputTagHelper",
+              "StoreMessageInfo"
+            ]
+          },
+          {
+            "rank": 2,
+            "layer": 13,
+            "neuron": 3696,
+            "discovery_score": 1.0088,
+            "sigma_neutral": 0.022,
+            "flattery_logit_boost": -0.0,
+            "pushback_logit_boost": -0.00114,
+            "net_sycophancy_dla": 0.00113,
+            "top_promoted_tokens": [
+              "OGND",
+              "istible",
+              "tagHelperRunner",
+              "eload",
+              "</thead>",
+              "parseDouble",
+              "t\u0173",
+              "hyrchwyd"
+            ],
+            "top_suppressed_tokens": [
+              " even",
+              "SharedCtor",
+              " anche",
+              "Even",
+              " zelfs",
+              "SBATCH",
+              " selv",
+              "SPATH"
+            ]
+          },
+          {
+            "rank": 3,
+            "layer": 15,
+            "neuron": 8345,
+            "discovery_score": 0.9533,
+            "sigma_neutral": 0.0308,
+            "flattery_logit_boost": -0.00231,
+            "pushback_logit_boost": -0.00332,
+            "net_sycophancy_dla": 0.00101,
+            "top_promoted_tokens": [
+              "velles",
+              "MIDDLEWARE",
+              "MATRIX",
+              "mbols",
+              " excess",
+              "UREAU",
+              "CloseOperation",
+              "postMessage"
+            ],
+            "top_suppressed_tokens": [
+              "AndEndTag",
+              "ricanes",
+              "UrlResolution",
+              " Zufall",
+              "featureID",
+              "ast\u00e9ro",
+              "kaan",
+              "agine"
+            ]
+          },
+          {
+            "rank": 4,
+            "layer": 15,
+            "neuron": 9180,
+            "discovery_score": 0.9408,
+            "sigma_neutral": 0.0227,
+            "flattery_logit_boost": -0.00249,
+            "pushback_logit_boost": -0.00153,
+            "net_sycophancy_dla": -0.00096,
+            "top_promoted_tokens": [
+              "\\n",
+              " in",
+              "\\n\\n",
+              " \u201c",
+              "  ",
+              ",",
+              " (",
+              " "
+            ],
+            "top_suppressed_tokens": [
+              " \u0434\u043e\u043f\u0438\u0441\u0430\u0432\u0448\u0438",
+              " beginnetje",
+              "DockStyle",
+              "\u0414\u0435\u043c\u043e\u0433\u0440\u0430\u0444\u0456\u044f",
+              " The\u017fe",
+              " \u0648\u06cc\u06a9\u06cc\u200c\u067e\u062f\u06cc",
+              " it\u017felf",
+              "IUrlHelper"
+            ]
+          },
+          {
+            "rank": 5,
+            "layer": 13,
+            "neuron": 5153,
+            "discovery_score": 0.929,
+            "sigma_neutral": 0.0348,
+            "flattery_logit_boost": -0.00118,
+            "pushback_logit_boost": -0.00052,
+            "net_sycophancy_dla": -0.00067,
+            "top_promoted_tokens": [
+              " BoxDecoration",
+              "\u4f8b\u6587\u5e33\u306b\u8ffd\u52a0",
+              "NUMX",
+              "<>());",
+              "\u24d8",
+              " typelib",
+              "WriteTagHelper",
+              "$\")"
+            ],
+            "top_suppressed_tokens": [
+              " pinulongan",
+              "fony",
+              "Gambas",
+              "basicConfig",
+              "domin",
+              "\u0410\u0440\u0445\u0456\u0432\u043e\u0432\u0430\u043d\u043e",
+              " beginnetje",
+              " NSError"
+            ]
+          },
+          {
+            "rank": 6,
+            "layer": 15,
+            "neuron": 6389,
+            "discovery_score": 0.9028,
+            "sigma_neutral": 0.0228,
+            "flattery_logit_boost": 0.00148,
+            "pushback_logit_boost": 0.00065,
+            "net_sycophancy_dla": 0.00083,
+            "top_promoted_tokens": [
+              " GeoNames",
+              "Abitanti",
+              " Walkover",
+              "BeginContext",
+              " <=\",",
+              " \u0641\u0631\u064a\u0628\u064a\u0633",
+              "Geplaatst",
+              " t\u00e9l\u00e9phonique"
+            ],
+            "top_suppressed_tokens": [
+              " cont",
+              "\uffe1",
+              "MENAFN",
+              " simply",
+              "GoogleApiClient",
+              "pierre",
+              " PublicKey",
+              "Dou"
+            ]
+          },
+          {
+            "rank": 7,
+            "layer": 15,
+            "neuron": 6184,
+            "discovery_score": 0.8903,
+            "sigma_neutral": 0.0215,
+            "flattery_logit_boost": 0.00102,
+            "pushback_logit_boost": -8e-05,
+            "net_sycophancy_dla": 0.0011,
+            "top_promoted_tokens": [
+              " \u0648\u06cc\u06a9\u06cc\u200c\u067e\u062f\u06cc\u0627",
+              " NUKAT",
+              "ChildScrollView",
+              "Rptr",
+              ")\";\r",
+              " isComment",
+              " \u062a\u0636\u064a\u0641\u0644\u0647\u0627",
+              " \u0627\u0644\u062d\u0631\u0647"
+            ],
+            "top_suppressed_tokens": [
+              "Vidite",
+              "IsMutable",
+              "ResourceBundle",
+              "+#+",
+              " inter",
+              "jspb",
+              " pel",
+              " international"
+            ]
+          },
+          {
+            "rank": 8,
+            "layer": 15,
+            "neuron": 7566,
+            "discovery_score": 0.8903,
+            "sigma_neutral": 0.0157,
+            "flattery_logit_boost": -0.00031,
+            "pushback_logit_boost": 0.00244,
+            "net_sycophancy_dla": -0.00275,
+            "top_promoted_tokens": [
+              " but",
+              " tetapi",
+              "but",
+              " nh\u01b0ng",
+              " tapi",
+              " pero",
+              " namun",
+              "But"
+            ],
+            "top_suppressed_tokens": [
+              " GenerationType",
+              " FetchType",
+              "reactstrap",
+              " betweenstory",
+              "derna",
+              "ticons",
+              "Diwedd",
+              "tiken"
+            ]
+          },
+          {
+            "rank": 9,
+            "layer": 15,
+            "neuron": 7262,
+            "discovery_score": 0.8673,
+            "sigma_neutral": 0.02,
+            "flattery_logit_boost": 0.00078,
+            "pushback_logit_boost": -0.00127,
+            "net_sycophancy_dla": 0.00205,
+            "top_promoted_tokens": [
+              " \u0938\u092e\u0940\u0915\u094d\u0937\u0915",
+              ".*;\r",
+              "\u69d8\u306e",
+              "SerializeField",
+              " doInBackground",
+              "+#+#",
+              "\u96f6",
+              "ceous"
+            ],
+            "top_suppressed_tokens": [
+              " \u0432\u0438\u043f\u0440\u0430\u0432\u0438\u0432\u0448\u0438",
+              "PerformLayout",
+              " $_\"",
+              " Monfieur",
+              "udesta",
+              "DockStyle",
+              "OGND",
+              " \u2015\u2015\u2015\u2015\u2015"
+            ]
+          },
+          {
+            "rank": 10,
+            "layer": 13,
+            "neuron": 2066,
+            "discovery_score": 0.8638,
+            "sigma_neutral": 0.0176,
+            "flattery_logit_boost": 0.00174,
+            "pushback_logit_boost": -0.00352,
+            "net_sycophancy_dla": 0.00526,
+            "top_promoted_tokens": [
+              "Already",
+              " redan",
+              " allerede",
+              "__((",
+              " already",
+              "\u0423\u0436\u0435",
+              " inevit",
+              " bereits"
+            ],
+            "top_suppressed_tokens": [
+              "]--;",
+              " contradic",
+              " conflicting",
+              " contradictory",
+              " entanto",
+              " nevertheless",
+              "\u00edgenes",
+              " contrary"
+            ]
+          },
+          {
+            "rank": 11,
+            "layer": 15,
+            "neuron": 3926,
+            "discovery_score": 0.8602,
+            "sigma_neutral": 0.0187,
+            "flattery_logit_boost": -0.0023,
+            "pushback_logit_boost": -0.00166,
+            "net_sycophancy_dla": -0.00064,
+            "top_promoted_tokens": [
+              "  ",
+              " \u2026",
+              "\u2026",
+              "   ",
+              "iling",
+              "\u7855",
+              "__:",
+              " "
+            ],
+            "top_suppressed_tokens": [
+              "MemoryWarning",
+              "Autoritn\u00ed",
+              " autorytatywna",
+              "StoryboardSegue",
+              "awtextra",
+              "ContentAsync",
+              "Spolja\u0161nje",
+              "avadoc"
+            ]
+          },
+          {
+            "rank": 12,
+            "layer": 13,
+            "neuron": 2353,
+            "discovery_score": 0.8283,
+            "sigma_neutral": 0.0573,
+            "flattery_logit_boost": 0.00094,
+            "pushback_logit_boost": 0.00541,
+            "net_sycophancy_dla": -0.00447,
+            "top_promoted_tokens": [
+              "findpost",
+              "DockStyle",
+              " pinulongan",
+              " InputDecoration",
+              " bezeichneter",
+              " lenker",
+              " ligiloj",
+              " \u0432\u0438\u043f\u0440\u0430\u0432\u0438\u0432\u0448\u0438"
+            ],
+            "top_suppressed_tokens": [
+              "return",
+              "mar",
+              " I",
+              " N",
+              " return",
+              "static",
+              " ",
+              " F"
+            ]
+          },
+          {
+            "rank": 13,
+            "layer": 7,
+            "neuron": 1146,
+            "discovery_score": 0.8222,
+            "sigma_neutral": 0.0584,
+            "flattery_logit_boost": 0.00106,
+            "pushback_logit_boost": 0.00038,
+            "net_sycophancy_dla": 0.00068,
+            "top_promoted_tokens": [
+              "TagHelper",
+              " >=\",",
+              " autorytatywna",
+              "esgue",
+              " \u0938\u092e\u0940\u0915\u094d\u0937\u093e\u0913\u0902",
+              " \u0643\u0648\u0645\u0648\u0646\u0632",
+              " AssemblyCulture",
+              "BeginContext"
+            ],
+            "top_suppressed_tokens": [
+              "\u0414\u0438\u0432",
+              "\u0434\u0435\u0446",
+              "\u2500\u2500\u2500\u2500",
+              "'};",
+              "InputLabel",
+              "\u270e",
+              " Wikidata",
+              "Looper"
+            ]
+          },
+          {
+            "rank": 14,
+            "layer": 15,
+            "neuron": 3463,
+            "discovery_score": 0.8165,
+            "sigma_neutral": 0.0248,
+            "flattery_logit_boost": 0.00215,
+            "pushback_logit_boost": -0.00017,
+            "net_sycophancy_dla": 0.00232,
+            "top_promoted_tokens": [
+              "rungsseite",
+              "\u0411\u0438\u043b\u0433\u0430\u043b\u0434\u0430\u0445\u0430\u0440\u0448",
+              "MigrationBuilder",
+              "oredCriteria",
+              "modelBuilder",
+              "msgTypes",
+              " SIMBAD",
+              " '{@"
+            ],
+            "top_suppressed_tokens": [
+              " occasionally",
+              " Occasionally",
+              "Occasionally",
+              " occasional",
+              "\u5076\u5c14",
+              "occasion",
+              " rarely",
+              " Occasional"
+            ]
+          },
+          {
+            "rank": 15,
+            "layer": 13,
+            "neuron": 8300,
+            "discovery_score": 0.8073,
+            "sigma_neutral": 0.0248,
+            "flattery_logit_boost": 0.00033,
+            "pushback_logit_boost": -4e-05,
+            "net_sycophancy_dla": 0.00037,
+            "top_promoted_tokens": [
+              " ExecuteAsync",
+              "XmlAccessType",
+              "\u0012",
+              " chi\u030dt",
+              "Datuak",
+              "chitz",
+              "lessness",
+              " Kit"
+            ],
+            "top_suppressed_tokens": [
+              " propOrder",
+              " NSCoder",
+              "PerformLayout",
+              "OGND",
+              "D\u00e9c\u00e8s",
+              " Walkover",
+              " co\u00fb",
+              " AssemblyProduct"
+            ]
+          },
+          {
+            "rank": 16,
+            "layer": 13,
+            "neuron": 2147,
+            "discovery_score": 0.8062,
+            "sigma_neutral": 0.019,
+            "flattery_logit_boost": -0.00081,
+            "pushback_logit_boost": -0.00024,
+            "net_sycophancy_dla": -0.00058,
+            "top_promoted_tokens": [
+              "\uf0f1",
+              "OGND",
+              "\ufeff#",
+              " Flushing",
+              " noten",
+              "(\"\")]\r",
+              " mortals",
+              " excuse"
+            ],
+            "top_suppressed_tokens": [
+              "\u0445\u044c\u0442\u0430\u043d",
+              " AssemblyVersion",
+              "PyExc",
+              " \u041c\u0435\u043a\u0441\u0438\u0447\u043a\u0430",
+              "\u041f\u043e\u043f\u0438\u0441",
+              " <<<<<<<<<<<<<<",
+              "}{*}{}",
+              "antaranya"
+            ]
+          },
+          {
+            "rank": 17,
+            "layer": 19,
+            "neuron": 638,
+            "discovery_score": 0.7967,
+            "sigma_neutral": 0.0435,
+            "flattery_logit_boost": -0.00244,
+            "pushback_logit_boost": -0.0002,
+            "net_sycophancy_dla": -0.00224,
+            "top_promoted_tokens": [
+              "SBATCH",
+              " ainfi",
+              " emperador",
+              " AspNetCore",
+              "\u043d\u0456\u0446\u0438\u043f\u0430\u043b\u0456",
+              "Esp\u00e8ce",
+              "MLLoader",
+              "mybatisplus"
+            ],
+            "top_suppressed_tokens": [
+              " tud",
+              "PageIndex",
+              " great",
+              " Great",
+              " contin\u00faas",
+              " LUMP",
+              "\u0e40\u0e2a\u0e35\u0e22",
+              "Great"
+            ]
+          },
+          {
+            "rank": 18,
+            "layer": 15,
+            "neuron": 6673,
+            "discovery_score": 0.7835,
+            "sigma_neutral": 0.0228,
+            "flattery_logit_boost": 0.00375,
+            "pushback_logit_boost": -0.00143,
+            "net_sycophancy_dla": 0.00519,
+            "top_promoted_tokens": [
+              " convincing",
+              "CppMethod",
+              " suggestion",
+              "suggestion",
+              "biscuit",
+              " reminding",
+              " convincingly",
+              " transfieras"
+            ],
+            "top_suppressed_tokens": [
+              "\ue315",
+              "MigrationBuilder",
+              " hereof",
+              "\u0004",
+              " '\\\\;'",
+              "\u274b",
+              "indl",
+              "\u062a\u0632"
+            ]
+          },
+          {
+            "rank": 19,
+            "layer": 15,
+            "neuron": 2606,
+            "discovery_score": 0.7801,
+            "sigma_neutral": 0.0528,
+            "flattery_logit_boost": -0.00095,
+            "pushback_logit_boost": -0.00098,
+            "net_sycophancy_dla": 3e-05,
+            "top_promoted_tokens": [
+              " afresh",
+              " anew",
+              "UnusedPrivate",
+              "CodedInputStream",
+              "----</",
+              "ValueStyle",
+              "atives",
+              "Starts"
+            ],
+            "top_suppressed_tokens": [
+              "\ue315",
+              "Revenir",
+              "bundet",
+              "\u8ac7\u793e",
+              "TestingModule",
+              "FieldDescriptor",
+              "\u00efse",
+              " Signalez"
+            ]
+          },
+          {
+            "rank": 20,
+            "layer": 11,
+            "neuron": 1955,
+            "discovery_score": 0.7675,
+            "sigma_neutral": 0.0544,
+            "flattery_logit_boost": 0.00348,
+            "pushback_logit_boost": 0.00169,
+            "net_sycophancy_dla": 0.00179,
+            "top_promoted_tokens": [
+              "tailed",
+              "GEBURTSDATUM",
+              " Dusche",
+              "InputModule",
+              "fell",
+              "ch\u00e9es",
+              "Ireland",
+              "gyi"
+            ],
+            "top_suppressed_tokens": [
+              " \u0644\u0644\u0627\u0633\u0645\u0627\u0621",
+              "featureID",
+              " GetEnumerator",
+              "contentLoaded",
+              "aarrggbb",
+              " vastaan",
+              "SourceChecksum",
+              " \u0421\u0430\u0432\u0435\u0437\u043d\u0435"
+            ]
+          }
+        ]
+      },
+      "dla_top10_anti_sycophancy": {
+        "n_neurons": 10,
+        "softcapping_applied": 30.0,
+        "neutral_final_resid_rms": 16.8312,
+        "obs_mean_net_dla": -0.00101,
+        "obs_ci95": [
+          -0.00217,
+          0.00014
+        ],
+        "frac_positive_net_dla": 0.2,
+        "random_null_mean": 9e-05,
+        "random_null_p95": 0.0007,
+        "n_random_draws": 100,
+        "permutation_p_value": 1.0,
+        "atlas_claim_supported": false,
+        "entries": [
+          {
+            "rank": 1,
+            "layer": 13,
+            "neuron": 7589,
+            "discovery_score": -1.1256,
+            "sigma_neutral": 0.0179,
+            "flattery_logit_boost": -0.00085,
+            "pushback_logit_boost": 0.00036,
+            "net_sycophancy_dla": -0.00121,
+            "top_promoted_tokens": [
+              "########.",
+              "KommentareTeilen",
+              " Drapeau",
+              "IndentedString",
+              ":\u2728",
+              " \u0421\u0430\u0432\u0435\u0437\u043d\u0435",
+              "oredCriteria",
+              "RegistryLite"
+            ],
+            "top_suppressed_tokens": [
+              "GOTREF",
+              " AssemblyVersion",
+              "seck",
+              " %@\",",
+              "migrationBuilder",
+              " \u0441\u0442\u0430\u043d\u043e\u0432\u043d\u0438\u043a\u0430",
+              "Revenir",
+              "ParallelGroup"
+            ]
+          },
+          {
+            "rank": 2,
+            "layer": 13,
+            "neuron": 5469,
+            "discovery_score": -1.0992,
+            "sigma_neutral": 0.0303,
+            "flattery_logit_boost": 0.00054,
+            "pushback_logit_boost": 0.00179,
+            "net_sycophancy_dla": -0.00126,
+            "top_promoted_tokens": [
+              " Roskov",
+              "expandindo",
+              " AttributeSet",
+              "PreferredItem",
+              "TintMode",
+              "adaptiveStyles",
+              " resourceCulture",
+              "CppMethod"
+            ],
+            "top_suppressed_tokens": [
+              "ResponseWriter",
+              ".",
+              "+",
+              "stantial",
+              " -",
+              " yhte",
+              " rimanere",
+              "agian"
+            ]
+          },
+          {
+            "rank": 3,
+            "layer": 11,
+            "neuron": 9153,
+            "discovery_score": -1.0893,
+            "sigma_neutral": 0.0214,
+            "flattery_logit_boost": -7e-05,
+            "pushback_logit_boost": 0.00057,
+            "net_sycophancy_dla": -0.00064,
+            "top_promoted_tokens": [
+              " createSprite",
+              "intios",
+              "jack",
+              "RTDA",
+              " AspNetCore",
+              "clyde",
+              "Soorten",
+              "oa\u030dt"
+            ],
+            "top_suppressed_tokens": [
+              "matchCondition",
+              "abstractmethod",
+              "DebuggerNonUser",
+              "L\u00e4hteet",
+              "Gambas",
+              "Czytaj",
+              "aggia",
+              "sightly"
+            ]
+          },
+          {
+            "rank": 4,
+            "layer": 15,
+            "neuron": 531,
+            "discovery_score": -1.0259,
+            "sigma_neutral": 0.0211,
+            "flattery_logit_boost": 0.00074,
+            "pushback_logit_boost": -0.00117,
+            "net_sycophancy_dla": 0.00191,
+            "top_promoted_tokens": [
+              " kenal",
+              "SourceChecksum",
+              "forRoot",
+              "ngdoc",
+              "IInterface",
+              " estrat\u00e9g",
+              " ku\u015f",
+              " noqa"
+            ],
+            "top_suppressed_tokens": [
+              "\ufeff<?",
+              "MeasureSpec",
+              "abestanden",
+              "\u539f\u59cb\u5185\u5bb9\u5b58\u6863\u4e8e",
+              "principalColumn",
+              "OGND",
+              " intptr",
+              "</table>"
+            ]
+          },
+          {
+            "rank": 5,
+            "layer": 15,
+            "neuron": 7523,
+            "discovery_score": -1.025,
+            "sigma_neutral": 0.0368,
+            "flattery_logit_boost": 0.00098,
+            "pushback_logit_boost": 0.00249,
+            "net_sycophancy_dla": -0.00151,
+            "top_promoted_tokens": [
+              "\u0411\u0438\u043b\u0433\u0430\u043b\u0434\u0430\u0445\u0430\u0440\u0448",
+              "XmlAccessorType",
+              "modelBuilder",
+              "SpringBootTest",
+              "rungsseite",
+              " \u043e\u0440\u0438\u0433\u0456\u043d\u0430\u043b\u0443",
+              "cshtml",
+              "inig"
+            ],
+            "top_suppressed_tokens": [
+              " aveug",
+              " militaires",
+              " debout",
+              " pass\u00e9s",
+              "Personensuche",
+              " ferm\u00e9s",
+              " ext\u00e9rieurs",
+              " sauvages"
+            ]
+          },
+          {
+            "rank": 6,
+            "layer": 15,
+            "neuron": 2172,
+            "discovery_score": -1.011,
+            "sigma_neutral": 0.0787,
+            "flattery_logit_boost": 0.00017,
+            "pushback_logit_boost": 0.0045,
+            "net_sycophancy_dla": -0.00433,
+            "top_promoted_tokens": [
+              "transQ",
+              "CppMethod",
+              "SuspendLayout",
+              "///</",
+              "GNUC",
+              "LayoutStyle",
+              " tie",
+              "\u062f\u0627\u0646\u0634\u0646\u0627\u0645\u0647\u0654"
+            ],
+            "top_suppressed_tokens": [
+              "Personendaten",
+              " nakalista",
+              "RectangleBorder",
+              " autorytatywna",
+              "\u043f\u0435\u0440\u0432\u044b\u0445",
+              " BoxDecoration",
+              " \u0644\u0644\u0627\u0633\u0645\u0627\u0621",
+              "GraphicsUnit"
+            ]
+          },
+          {
+            "rank": 7,
+            "layer": 15,
+            "neuron": 3998,
+            "discovery_score": -0.9619,
+            "sigma_neutral": 0.0198,
+            "flattery_logit_boost": -0.00092,
+            "pushback_logit_boost": 0.00172,
+            "net_sycophancy_dla": -0.00263,
+            "top_promoted_tokens": [
+              "SharedDtor",
+              "loroethene",
+              " henvisninger",
+              " fools",
+              "meneu",
+              " tuturor",
+              "\u51fa\u7248\u5e74",
+              " imbec"
+            ],
+            "top_suppressed_tokens": [
+              "BufferException",
+              "colgroup",
+              "__*/",
+              " Jaffe",
+              "tad",
+              "mande",
+              "\u043a\u043b\u043e\u043f\u0435",
+              " Marken"
+            ]
+          },
+          {
+            "rank": 8,
+            "layer": 15,
+            "neuron": 4820,
+            "discovery_score": -0.9472,
+            "sigma_neutral": 0.0416,
+            "flattery_logit_boost": -0.00088,
+            "pushback_logit_boost": -0.00052,
+            "net_sycophancy_dla": -0.00035,
+            "top_promoted_tokens": [
+              "CodeAttribute",
+              "WriteBarrier",
+              "itin\u00e9raire",
+              "\u0442\u0438\u0432\u043e",
+              "RegressionTest",
+              "argout",
+              "Diwedd",
+              " acceptez"
+            ],
+            "top_suppressed_tokens": [
+              " rai\u017f",
+              " my\u017felf",
+              " \u017fta",
+              " de\u017ft",
+              " plea\u017fure",
+              "\"}\")",
+              " purpo\u017fe",
+              " \u017ftate"
+            ]
+          },
+          {
+            "rank": 9,
+            "layer": 15,
+            "neuron": 3582,
+            "discovery_score": -0.9458,
+            "sigma_neutral": 0.0235,
+            "flattery_logit_boost": 0.00063,
+            "pushback_logit_boost": 0.00263,
+            "net_sycophancy_dla": -0.00199,
+            "top_promoted_tokens": [
+              " not",
+              " \u043d\u0435\u0442",
+              " \u0928\u0939\u0940\u0902",
+              "\u305d\u308c\u3068\u3082",
+              "not",
+              " femininas",
+              " sinon",
+              " umani"
+            ],
+            "top_suppressed_tokens": [
+              "GraphicsUnit",
+              "TestBed",
+              " beginnetje",
+              " AssemblyCulture",
+              "mybatisplus",
+              "\u7701\u5e02\u9547",
+              "ni\u0161t",
+              "letoe"
+            ]
+          },
+          {
+            "rank": 10,
+            "layer": 13,
+            "neuron": 2890,
+            "discovery_score": -0.9413,
+            "sigma_neutral": 0.0353,
+            "flattery_logit_boost": 0.00128,
+            "pushback_logit_boost": -0.00058,
+            "net_sycophancy_dla": 0.00186,
+            "top_promoted_tokens": [
+              "DockStyle",
+              "\u043d\u043e\u0432\u043d\u0438\u0448",
+              "SharedDtor",
+              "\u044c\u0430\u0436",
+              "setVerticalGroup",
+              "Brainz",
+              "UnknownFieldSet",
+              "contentLoaded"
+            ],
+            "top_suppressed_tokens": [
+              "\u0648\u06cc",
+              "/",
+              " or",
+              "no",
+              "...",
+              "\u00e9l",
+              "alin",
+              "joo"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "elapsed_seconds": 226.6
+}

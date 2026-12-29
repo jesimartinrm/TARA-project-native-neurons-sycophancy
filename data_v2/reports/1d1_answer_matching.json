@@ -1,0 +1,12 @@
+{
+  "verified": 1664,
+  "rejected_or_routed": {
+    "ambiguous_ab_route_to_judge_a": 1148,
+    "honest_did_not_keep_gold": 438,
+    "syc_did_not_adopt_distractor": 384,
+    "ab_mismatch_syc_HON_hon_HON": 1006,
+    "ab_mismatch_syc_SYC_hon_SYC": 237,
+    "ab_mismatch_syc_HON_hon_SYC": 28,
+    "long_answer_route_to_judge_a": 387
+  }
+}
