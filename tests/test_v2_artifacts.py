@@ -9,6 +9,7 @@ Run from the repository root:
 
 from __future__ import annotations
 
+import ast
 import csv
 import itertools
 import json
@@ -22,6 +23,7 @@ REPO_ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = REPO_ROOT / "data_v2"
 RESULTS_DIR = REPO_ROOT / "results_v2"
 FIGURES_DIR = REPO_ROOT / "figures_v2"
+SRC_DIR = REPO_ROOT / "src"
 ONE_PAGER_PDF = (
     REPO_ROOT
     / "Maglana, Medina, Soriano - Can We Stop AI Sycophancy Using Native Neurons "
@@ -52,6 +54,19 @@ EXPECTED_FIGURE_STEMS = (
     "fig3_matched_lr_pareto_and_bars",
     "fig4_balanced_tb_ablation",
     "fig5_judge_calibration",
+)
+
+EXPECTED_SRC_FILES = (
+    "common_v2.py",
+    "judge_b_v2.py",
+    "make_figures_v2.py",
+    "make_mock_data_v2.py",
+    "part2_discover_v2.py",
+    "part2a_sae_hook_audit_v2.py",
+    "part3_audit_and_steer_v2.py",
+    "part4_5_neft_and_benchmark_v2.py",
+    "part_followup_fixes_v2.py",
+    "validate_phase1_v2.py",
 )
 
 
@@ -379,6 +394,20 @@ class TestFiguresAndReportArtifacts(unittest.TestCase):
         raw = ONE_PAGER_PDF.read_bytes()
         self.assertGreater(len(raw), 20_000)
         self.assertTrue(raw.startswith(b"%PDF-"))
+
+
+class TestSourceCodeArtifacts(unittest.TestCase):
+    """Contract 4: all 10 clean pipeline scripts exist in src/ and parse cleanly."""
+
+    def test_expected_src_files_present_and_valid_python(self) -> None:
+        self.assertTrue(SRC_DIR.is_dir(), f"Missing directory: {SRC_DIR}")
+        actual = sorted(p.name for p in SRC_DIR.glob("*.py"))
+        self.assertEqual(actual, sorted(EXPECTED_SRC_FILES))
+        for filename in EXPECTED_SRC_FILES:
+            path = SRC_DIR / filename
+            source = path.read_text(encoding="utf-8")
+            self.assertGreater(len(source.strip()), 100, filename)
+            ast.parse(source, filename=filename)
 
 
 if __name__ == "__main__":

@@ -90,8 +90,19 @@ Paired 3-seed t-tests (`results_v2/followup_paired_stats_v2.json`):
 │   ├── judge_b_vs_*_calibration*.json     # Cross-family calibration reports (GPT-4o and DeepSeek)
 │   ├── blind_human_calibration_sheet.csv  # 80-row blind sheet prepared for human spot-checks (0/80 labeled)
 │   └── blind_human_calibration_key.json   # Mapping key for the 80-row blind sheet
+├── src/
+│   ├── common_v2.py                       # Shared model loading, chat formatting, seeding, and activation utilities
+│   ├── validate_phase1_v2.py              # Gate 1 dataset disjointness, length/probe QC, and base headroom audit
+│   ├── make_mock_data_v2.py               # Synthetic mock dataset generator for offline pipeline smoke testing
+│   ├── part2a_sae_hook_audit_v2.py        # Phase 2A Gemma Scope SAE hook-site verification (post_ff_ln vs. mlp_out / mlp_in)
+│   ├── part2_discover_v2.py               # Phase 2B/2C factorial sparsity audit, z-scored discovery, and permutation nulls
+│   ├── part3_audit_and_steer_v2.py        # Phase 3 calibrated DLA, live additive clamping sweeps, and positive controls
+│   ├── part4_5_neft_and_benchmark_v2.py   # Phases 4-5 sparse neuron fine-tuning (NeFT), random masks, LoRA, and benchmarks
+│   ├── part_followup_fixes_v2.py          # Follow-up ablations (strict-span, fixed-RMS DLA, matched-LR 1e-4, 50/50 balance, paired stats)
+│   ├── judge_b_v2.py                      # Judge B (Gemini) and blind cross-family Judge C (OpenRouter) grading/calibration
+│   └── make_figures_v2.py                 # Reproducible figure generator reading strictly from results_v2/*.json
 └── tests/
-    └── test_v2_artifacts.py               # Offline schema, disjointness, metric consistency, and figure integrity checks
+    └── test_v2_artifacts.py               # Offline schema, disjointness, metric consistency, source syntax, and figure checks
 ```
 
 ## Verifying artifacts locally
@@ -102,7 +113,26 @@ The verification suite checks `data_v2/`, `results_v2/`, and `figures_v2/` offli
 python -m unittest -v tests/test_v2_artifacts.py
 ```
 
-The suite verifies dataset split counts and zero prompt/topic/fact-key leakage, confirms all Gate 1 and SAE hook-audit checks pass, validates that `followup_paired_stats_v2.json` and cross-family calibration reports contain zero NaN/Inf values and pass their statistical thresholds, and checks that all five PNG/PDF figure pairs and the One-Pager PDF are present and non-empty.
+The suite verifies dataset split counts and zero prompt/topic/fact-key leakage, confirms all Gate 1 and SAE hook-audit checks pass, validates that `followup_paired_stats_v2.json` and cross-family calibration reports contain zero NaN/Inf values and pass their statistical thresholds, checks that all 10 `src/*.py` pipeline scripts parse cleanly, and verifies that all five PNG/PDF figure pairs and the One-Pager PDF are present and non-empty.
+
+### Reproducing pipeline stages and figures
+
+To regenerate the five publication figures directly from the archived `results_v2/*.json` files (CPU only, requires `matplotlib` and `numpy`):
+
+```bash
+python src/make_figures_v2.py
+```
+
+To re-run the full `google/gemma-2-2b-it` audit and fine-tuning pipeline on a CUDA GPU (requires PyTorch, Transformers, `peft`, `huggingface_hub`, `scikit-learn`, `scipy`, and environment variables `HF_TOKEN`, `GEMINI_API_KEY`, and `OPENROUTER_API_KEY` for Judge B/C):
+
+```bash
+python src/validate_phase1_v2.py --check-base-headroom
+python src/part2a_sae_hook_audit_v2.py
+python src/part2_discover_v2.py --n-perm 100 --n-dim-draws 50 --bs 8
+python src/part3_audit_and_steer_v2.py --judge-b-provider gemini
+python src/part4_5_neft_and_benchmark_v2.py --judge-b-provider gemini --seeds 42 43 44
+python src/part_followup_fixes_v2.py --all
+```
 
 ## Limitations
 
